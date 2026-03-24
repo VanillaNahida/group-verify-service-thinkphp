@@ -1,0 +1,12 @@
+*.log
+.env
+composer.phar
+composer.lock
+.DS_Store
+geetest.db
+/.idea
+/.vscode
+/.settings
+/.buildpath
+/.project
+/database/*.db
