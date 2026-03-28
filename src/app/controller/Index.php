@@ -8,7 +8,6 @@ class Index extends BaseController
 {
     public function index()
     {
-        $version = \think\facade\App::version();
         $html = '<!DOCTYPE html>
 <html>
 <head>
@@ -16,8 +15,8 @@ class Index extends BaseController
     <title>Group Verify Service</title>
     <style>
         @font-face {
-            font-family: "zh-cn-ys";
-            src: url("https://webstatic.mihoyo.com/common/clgm-static/ys/fonts/zh-cn.ttf") format("truetype");
+            font-family: "zh-cn";
+            src: url("https://webstatic.mihoyo.com/common/clgm-static/sr/fonts/zh-cn.ttf") format("truetype");
             font-display: swap;
         }
 
@@ -25,16 +24,16 @@ class Index extends BaseController
             padding: 0;
             margin: 0;
             box-sizing: border-box;
-            font-family: "zh-cn-ys", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            font-family: "zh-cn", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
         }
         body {
-            font-family: "zh-cn-ys", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            font-family: "zh-cn", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
             min-height: 100vh;
             display: flex;
             flex-direction: column;
             justify-content: center;
             align-items: center;
-            color: #fa709a;
+            color: #00f2fe;
             position: relative;
             overflow: hidden;
         }
@@ -54,27 +53,33 @@ class Index extends BaseController
         }
         .content-box {
             background: rgba(0, 0, 0, 0.4);
-            backdrop-filter: blur(5px);
+            backdrop-filter: blur(2px);
             -webkit-backdrop-filter: blur(10px);
             border-radius: 20px;
             padding: 60px 40px;
             box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
             border: 1px solid rgba(255, 255, 255, 0.1);
         }
-        .emoji {
-            font-size: 80px;
-            margin-bottom: 30px;
-            animation: bounce 2s infinite;
+        .image {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 30px;
+            animation: bounce 3s infinite;
+        }
+        .image img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
         }
         @keyframes bounce {
             0%, 100% { transform: translateY(0); }
             50% { transform: translateY(-20px); }
         }
-        .version {
+        .title {
             font-size: 48px;
             font-weight: bold;
             margin-bottom: 20px;
-            background: linear-gradient(90deg, #f093fb 0%, #f5576c 100%);
+            background: linear-gradient(90deg, #4facfe 0%, #00f2fe 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
@@ -85,7 +90,7 @@ class Index extends BaseController
             font-size: 24px;
             margin-bottom: 40px;
             opacity: 0.9;
-            background: linear-gradient(90deg, #f093fb 0%, #f5576c 100%);
+            background: linear-gradient(90deg, #4facfe 0%, #00f2fe 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
@@ -97,7 +102,7 @@ class Index extends BaseController
             opacity: 0.8;
         }
         .icp a {
-            background: linear-gradient(90deg, #f093fb 0%, #f5576c 100%);
+            background: linear-gradient(90deg, #4facfe 0%, #00f2fe 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
@@ -120,7 +125,7 @@ class Index extends BaseController
         .hitokoto-text {
             font-style: italic;
             margin-bottom: 10px;
-            background: linear-gradient(90deg, #f093fb 0%, #f5576c 100%);
+            background: linear-gradient(90deg, #4facfe 0%, #00f2fe 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
@@ -130,7 +135,7 @@ class Index extends BaseController
             font-size: 14px;
             opacity: 0.7;
             text-align: right;
-            background: linear-gradient(90deg, #f093fb 0%, #f5576c 100%);
+            background: linear-gradient(90deg, #4facfe 0%, #00f2fe 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
@@ -144,9 +149,9 @@ class Index extends BaseController
     </video>
     <div class="container">
         <div class="content-box">
-            <div class="emoji">:)</div>
-            <div class="version">ThinkPHP V' . $version . '</div>
-            <div class="slogan">18载初心不改 - 你值得信赖的PHP框架</div>
+            <div class="image"><img src="https://img.dkdun.cn/v1/2026/17/5b08cad7b438cb08.png" alt="Yurizono Seia ~❤️"></div>
+            <div class="title">入群验证网关</div>
+            <div class="slogan">更现代的入群验证解决方案~</div>
             <div class="hitokoto" id="hitokoto">
                 <div class="hitokoto-text" id="hitokoto-text">加载中...</div>
                 <div class="hitokoto-from" id="hitokoto-from"></div>

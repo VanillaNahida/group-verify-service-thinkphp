@@ -251,13 +251,13 @@ class VerifyController extends BaseController
         
         /* 简化字体定义，避免加载失败 */
         @font-face {
-            font-family: "zh-cn-ys";
-            src: url("https://webstatic.mihoyo.com/common/clgm-static/ys/fonts/zh-cn.ttf") format("truetype");
+            font-family: "zh-cn";
+            src: url("https://webstatic.mihoyo.com/common/clgm-static/sr/fonts/zh-cn.ttf") format("truetype");
             font-display: swap;
         }
         
         body {
-            font-family: "zh-cn-ys", -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+            font-family: "zh-cn", -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
             min-height: 100vh;
             display: flex;
             align-items: center;
@@ -331,7 +331,7 @@ class VerifyController extends BaseController
             color: white;
             border: none;
             padding: 12px 35px;
-            font-family: "zh-cn-ys", "Courier New", monospace;
+            font-family: "zh-cn", "Courier New", monospace;
             font-size: 16px;
             border-radius: 8px;
             cursor: pointer;
@@ -387,13 +387,13 @@ class VerifyController extends BaseController
         
         /* 简化字体定义，避免加载失败 */
         @font-face {
-            font-family: "zh-cn-ys";
-            src: url("https://webstatic.mihoyo.com/common/clgm-static/ys/fonts/zh-cn.ttf") format("truetype");
+            font-family: "zh-cn";
+            src: url("https://webstatic.mihoyo.com/common/clgm-static/sr/fonts/zh-cn.ttf") format("truetype");
             font-display: swap;
         }
         
         body {
-            font-family: "zh-cn-ys", -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+            font-family: "zh-cn", -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
             min-height: 100vh;
             display: flex;
             align-items: center;
@@ -465,7 +465,7 @@ class VerifyController extends BaseController
             background: white;
             border-radius: 10px;
             border: 2px dashed #00b09b;
-            font-family: "zh-cn-ys", "Courier New", monospace;
+            font-family: "zh-cn", "Courier New", monospace;
         }
         
         .btn-copy {
@@ -473,7 +473,7 @@ class VerifyController extends BaseController
             color: white;
             border: none;
             padding: 12px 35px;
-            font-family: "zh-cn-ys", "Courier New", monospace;
+            font-family: "zh-cn", "Courier New", monospace;
             font-size: 16px;
             border-radius: 8px;
             cursor: pointer;
@@ -641,13 +641,13 @@ class VerifyController extends BaseController
         
         /* 简化字体定义，避免加载失败 */
         @font-face {
-            font-family: "zh-cn-ys";
-            src: url("https://webstatic.mihoyo.com/common/clgm-static/ys/fonts/zh-cn.ttf") format("truetype");
+            font-family: "zh-cn";
+            src: url("https://webstatic.mihoyo.com/common/clgm-static/sr/fonts/zh-cn.ttf") format("truetype");
             font-display: swap;
         }
         
         body {
-            font-family: "zh-cn-ys", -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+            font-family: "zh-cn", -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
             min-height: 100vh;
             display: flex;
             align-items: center;
@@ -709,7 +709,7 @@ class VerifyController extends BaseController
             padding: 16px 50px;
             font-size: 18px;
             font-weight: bold;
-            font-family: "zh-cn-ys", "Courier New", monospace;
+            font-family: "zh-cn", "Courier New", monospace;
             border-radius: 12px;
             cursor: pointer;
             transition: all 0.3s ease;
@@ -766,7 +766,7 @@ class VerifyController extends BaseController
             background: white;
             border-radius: 10px;
             border: 2px dashed #00b09b;
-            font-family: "zh-cn-ys", "Courier New", monospace;
+            font-family: "zh-cn", "Courier New", monospace;
         }
         
         .btn-copy {
@@ -774,7 +774,7 @@ class VerifyController extends BaseController
             color: white;
             border: none;
             padding: 12px 35px;
-            font-family: "zh-cn-ys", "Courier New", monospace;
+            font-family: "zh-cn", "Courier New", monospace;
             font-size: 16px;
             border-radius: 8px;
             cursor: pointer;

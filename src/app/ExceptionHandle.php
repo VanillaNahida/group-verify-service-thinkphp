@@ -106,13 +106,13 @@ class ExceptionHandle extends Handle
         
         /* 简化字体定义，避免加载失败 */
         @font-face {
-            font-family: "zh-cn-ys";
-            src: url("https://webstatic.mihoyo.com/common/clgm-static/ys/fonts/zh-cn.ttf") format("truetype");
+            font-family: "zh-cn";
+            src: url("https://webstatic.mihoyo.com/common/clgm-static/sr/fonts/zh-cn.ttf") format("truetype");
             font-display: swap;
         }
         
         body {
-            font-family: "zh-cn-ys", -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+            font-family: "zh-cn", -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
             min-height: 100vh;
             display: flex;
             align-items: center;
