@@ -11,7 +11,7 @@
 use think\facade\Route;
 
 Route::get('think', function () {
-    return 'hello,ThinkPHP8!';
+    abort(404);
 });
 
 Route::get('hello/:name', 'index/hello');
